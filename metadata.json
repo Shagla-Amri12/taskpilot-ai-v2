@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot AI",
+  "description": "Your AI Productivity Companion. An AI-powered productivity app to plan, prioritize, schedule, and smash deadlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
